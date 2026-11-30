@@ -2,7 +2,7 @@
 
 A workshop build that combines a wooden skeeball cabinet, a curved launch ramp, and an electronic scoreboard.
 
-I helped build the machine and contributed to the wiring and scoring code.
+I created the CAD design and built the entire wooden structure, including the cabinet, lane, and ramp. I also contributed some wiring and scoring code.
 
 ![Assembled skeeball machine showing the lane, scoring rings, and scoreboard](photos/assembled-machine.jpg)
 
