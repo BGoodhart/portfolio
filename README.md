@@ -9,7 +9,7 @@ The [TNaxis website repository](https://github.com/BGoodhart/TNaxisPage) include
 ## Other projects
 
 - **Sudoku solver:** Java implementation of recursive backtracking with constraint propagation.
-- **Arcade skeeball and pinball:** Physical machines built using custom circuitry, embedded programming, and software-driven game logic.
+- **[Skeeball arcade machine](skeeball/):** Team-built arcade machine with infrared ball detection and an electronic scoreboard. Includes build photos and the proposed fix for double counting.
 
 ## Booking availability demo
 
