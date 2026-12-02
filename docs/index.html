@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Blake Goodhart’s portfolio and resume, featuring TNaxis, a six-motor cube solver, and a custom skeeball machine.">
+  <title>Blake Goodhart | Engineering Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar shell">
+    <a class="brand" href="#" aria-label="Blake Goodhart home">BG<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a class="outline" href="https://github.com/BGoodhart">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="name">
+      <div class="intro">
+        <p class="overline">Computer science · Elizabethtown College</p>
+        <h1 id="name">Blake<br>Goodhart<span>.</span></h1>
+        <p class="lede">I build software that connects to the real world, from an AI receptionist to an Arduino-powered cube-solving robot.</p>
+        <div class="actions"><a class="button" href="#projects">Explore projects</a><a class="outline" href="#resume">View resume</a></div>
+      </div>
+      <a class="feature photo-link" href="https://github.com/BGoodhart/rubiks-cube-solver-robot">
+        <img src="assets/robot.jpg" alt="" fetchpriority="high">
+        <span class="feature-caption"><span><small>Python · Arduino · CAD</small><strong>Rubik’s Cube Solver Robot</strong></span><span class="round" aria-hidden="true">↗</span></span>
+      </a>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section-head"><h2 id="projects-title">Selected projects</h2><a href="https://github.com/BGoodhart/portfolio">GitHub portfolio <span aria-hidden="true">↗</span></a></div>
+      <div class="projects">
+        <a class="card" href="https://github.com/BGoodhart/rubiks-cube-solver-robot">
+          <div class="cover"><img src="assets/robot.jpg" alt="" loading="lazy"></div>
+          <div class="card-body"><p>Robotics · Embedded systems</p><h3>Rubik’s Cube Solver Robot</h3><span>Six stepper motors execute face turns from a Python solver interface over USB serial.</span><span class="card-cta">Code &amp; demo <span aria-hidden="true">↗</span></span></div>
+        </a>
+        <a class="card" href="https://github.com/BGoodhart/portfolio/tree/main/skeeball">
+          <div class="cover skeeball"><img src="assets/skeeball.jpg" alt="" loading="lazy"></div>
+          <div class="card-body"><p>CAD · Woodworking · Electronics</p><h3>Skeeball Arcade Machine</h3><span>A full wooden arcade lane with a curved ramp, infrared scoring, and a four-digit display.</span><span class="card-cta">Build photos <span aria-hidden="true">↗</span></span></div>
+        </a>
+        <a class="card" href="https://github.com/BGoodhart/TNaxisPage">
+          <div class="cover tnaxis"><img src="assets/tnaxis.png" alt="" loading="lazy"></div>
+          <div class="card-body"><p>Python · Flask · APIs</p><h3>TNaxis</h3><span>An AI receptionist that captures caller details and books or reschedules appointments.</span><span class="card-cta">Website source <span aria-hidden="true">↗</span></span></div>
+        </a>
+      </div>
+    </section>
+
+    <section id="resume" class="section resume" aria-labelledby="resume-title">
+      <h2 id="resume-title">Resume</h2>
+      <div class="resume-grid">
+        <div>
+          <h3>Technical experience</h3>
+          <h4>TNaxis · Founder</h4><p class="meta">2026–Present</p>
+          <ul><li>Built a Flask receptionist that collects caller details, checks Google Calendar availability, and books or reschedules appointments.</li><li>Integrated the OpenAI API for caller conversations and used SQLite to store customer records.</li><li>Built a public demo-booking page backed by a calendar scheduling API.</li></ul>
+          <h3>Project highlights</h3>
+          <ul><li>Built a 3D-printed, six-motor cube robot and connected its Python interface and Kociemba solver to Arduino firmware.</li><li>Designed the skeeball machine in CAD, built the wooden structure, and proposed a one-second per-sensor cooldown to prevent double counting.</li><li>Implemented a Java linked-list radix sort and verified it on one million generated integers.</li></ul>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <h4>Elizabethtown College</h4><p class="meta">B.S. Computer Science, AI Concentration · Expected December 2028</p>
+          <p>Honors Program</p>
+          <p>Coursework includes Systems Programming and Probability &amp; Statistics. Data Structures and Database Systems are in progress.</p>
+          <h3>Technical skills</h3>
+          <p>Python, Java, C, SQL, JavaScript, HTML/CSS, Flask, SQLite, Git, Arduino, and Onshape.</p>
+          <h3>Volunteer experience</h3>
+          <h4>Penn Fusion Soccer Academy</h4><p class="meta">Soccer Field Setup Volunteer · Feb–Apr 2025</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>Blake Goodhart</span><a href="https://github.com/BGoodhart">GitHub <span aria-hidden="true">↗</span></a></footer>
+</body>
+</html>

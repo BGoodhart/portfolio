@@ -1,5 +1,7 @@
 # Blake Goodhart | Project Portfolio
 
+[View my resume and project site](https://bgoodhart.github.io/portfolio/)
+
 I study computer science at Elizabethtown College. My projects cover web development, scheduling workflows, and embedded systems.
 
 ## TNaxis website
